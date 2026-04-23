@@ -1,0 +1,131 @@
+@font-face {
+  font-family: 'monts';
+  src: url('montserrat/Montserrat-Light.otf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+    margin: 0;
+    font-family: 'monts';
+    background-color: #03110d; 
+    color: white;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background-color: #020a09;
+    font-family: 'monts';
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+
+.hero {
+    padding: 60px 40px;
+    background: linear-gradient(
+        to right,
+        #0b3d33,   
+        #415c57    
+    );
+}
+
+.hero h1 {
+    font-size: 40px;
+    font-family: 'monts';
+    color:#A38560
+}
+
+.hero button{
+    background-color: #03110d;
+    padding: 6px;
+    font-size: 10px;
+    color: #ffffff;
+    border: none;
+}
+
+.desc {
+    max-width: 500px;
+}
+
+
+.about {
+    color: #A2845E;
+    font-size: 30px;
+    padding: 40px;
+}
+
+.about-box {
+    font-size: 15px;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background-color: #0a3a31;
+    padding: 20px;
+}
+
+
+.skills {
+    padding: 50px;
+    display: flex;
+    justify-content: space-around;
+    height: 60px;
+}
+
+.skill-card {
+    color: #A2845E;
+    font-size: 20px;
+    background-color: #0b3d33;
+    height: 60px;
+    width: 200px;
+    padding: 10px;
+}
+
+ul {
+    color: #ffffff;
+    justify-content: center;
+    list-style: none;
+   
+}
+
+
+.projects {
+    color: #A2845E;
+    text-align: center;
+    padding: 40px;
+}
+
+.project-row {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+
+.project img {
+    width: 250px;
+    height: 200px;
+}
+
+
+
+.contact {
+    color: #A2845E;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+}
+
+.contact-right input,
+.contact-right textarea {
+    width: 200px;
+    margin: 5px 0;
+}
